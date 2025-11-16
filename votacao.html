@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Votação — Cine Underground</title>
+    <link rel="stylesheet" href="votacao.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="fotoSIte.png" />
+  </head>
+  <body>
+    <!-- Cabeçalho -->
+    <header class="topo-site">
+      <div class="logo-texto">CINE UNDERGROUND</div>
+      <nav class="navegacao-principal">
+        <a href="index.html">Início</a>
+        <a href="votacao.html">Votação</a>
+        <a href="ingressos.html">Ingressos</a>
+      </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="banner-principal">
+      <div class="conteudo-banner">
+        <h1>Vote nos seus 2 favoritos!</h1>
+        <p>
+          Escolha quais filmes você quer ver de novo na tela grande do cinema.
+        </p>
+        <p>
+          Você tem 2 votos disponíveis, use-os em filmes diferentes e escolha
+          com sabedoria!
+        </p>
+      </div>
+    </section>
+
+    <!-- Lista de Filmes para Votação -->
+    <section class="sessao-filmes">
+      <h2 class="titulo-sessao">Filmes para Votação:</h2>
+      <div class="grade-filmes">
+        <div class="cartao-filme">
+          <div class="imagem-filme goodfellas"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">GoodFellas</h3>
+            <p class="ano-lancamento">1990</p>
+            <button id="voto0" class="botao-acao" onclick="votar(0)">
+              Votar
+            </button>
+            <p id="contador0" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme angrymen"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">12 Angry Men</h3>
+            <p class="ano-lancamento">1957</p>
+            <button id="voto1" class="botao-acao" onclick="votar(1)">
+              Votar
+            </button>
+            <p id="contador1" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme lawrance"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Lawrance of Arabia</h3>
+            <p class="ano-lancamento">1962</p>
+            <button id="voto2" class="botao-acao" onclick="votar(2)">
+              Votar
+            </button>
+            <p id="contador2" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme deus"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Deus e o Diabo na Terra do Sol</h3>
+            <p class="ano-lancamento">1964</p>
+            <button id="voto3" class="botao-acao" onclick="votar(3)">
+              Votar
+            </button>
+            <p id="contador3" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme paradiso"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Cinema Paradiso</h3>
+            <p class="ano-lancamento">1988</p>
+            <button id="voto4" class="botao-acao" onclick="votar(4)">
+              Votar
+            </button>
+            <p id="contador4" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme lahaine"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">La Haine</h3>
+            <p class="ano-lancamento">1995</p>
+            <button id="voto5" class="botao-acao" onclick="votar(5)">
+              Votar
+            </button>
+            <p id="contador5" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme inglourious"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Inglourious Basterds</h3>
+            <p class="ano-lancamento">2009</p>
+            <button id="voto6" class="botao-acao" onclick="votar(6)">
+              Votar
+            </button>
+            <p id="contador6" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme heat"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Heat</h3>
+            <p class="ano-lancamento">1995</p>
+            <button id="voto7" class="botao-acao" onclick="votar(7)">
+              Votar
+            </button>
+            <p id="contador7" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme memento"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Memento</h3>
+            <p class="ano-lancamento">2000</p>
+            <button id="voto8" class="botao-acao" onclick="votar(8)">
+              Votar
+            </button>
+            <p id="contador8" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+
+        <div class="cartao-filme">
+          <div class="imagem-filme psycho"></div>
+          <div class="detalhes-filme">
+            <h3 class="nome-filme">Psycho</h3>
+            <p class="ano-lancamento">1960</p>
+            <button id="voto9" class="botao-acao" onclick="votar(9)">
+              Votar
+            </button>
+            <p id="contador9" class="contador-votos">Votos: 0</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape-site">
+      <div class="conteudo-rodape">
+        <div class="logo-rodape">CINE UNDERGROUND</div>
+        <div class="direitos-autorais">
+          &copy; 2025 Cine Underground. Todos os direitos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <script src="votacao.js"></script>
+  </body>
+</html>

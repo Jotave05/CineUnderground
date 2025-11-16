@@ -1,0 +1,246 @@
+/* Reset e fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background: #8b1538;
+  color: #1e1e1e;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #8b1538;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: #8b1538;
+  transition: 0.3s;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+/* Cabeçalho */
+.topo-site {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #f5f5f5;
+}
+
+.logo-texto {
+  font-size: 24px;
+  font-weight: bold;
+  color: #8b1538;
+}
+
+.navegacao-principal {
+  display: flex;
+  gap: 20px;
+}
+
+.navegacao-principal a {
+  font-size: 18px;
+}
+
+/* Banner */
+.banner-principal {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #8b1538;
+  color: #fff;
+}
+
+.conteudo-banner h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  padding: 0 10px;
+}
+
+.conteudo-banner p {
+  font-size: 18px;
+  padding: 0 10px;
+}
+
+/* Sessão de filmes */
+.sessao-filmes {
+  padding: 40px 20px;
+}
+
+.titulo-sessao {
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Grid de filmes */
+.grade-filmes {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cartao-filme {
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Imagens dos filmes */
+.imagem-filme {
+  width: 100%;
+  aspect-ratio: 2/3;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Filmes */
+.goodfellas {
+  background-image: url("GoodFellas.jpg");
+}
+.angrymen {
+  background-image: url("AngryMen.jpg");
+}
+.lawrance {
+  background-image: url("LAWRANCE.jpg");
+}
+.deus {
+  background-image: url("Deus-e-o-diabo.jpg");
+}
+.paradiso {
+  background-image: url("paradiso.webp");
+}
+.lahaine {
+  background-image: url("LaHaine.jpg");
+}
+.inglourious {
+  background-image: url("Inglorious.jpg");
+}
+.heat {
+  background-image: url("Heat.jpg");
+}
+.memento {
+  background-image: url("Memento.jpg");
+}
+.psycho {
+  background-image: url("Psycho.jpg");
+}
+
+/* Detalhes do filme */
+.detalhes-filme {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nome-filme {
+  font-size: 16px;
+  font-weight: bold;
+  color: #8b1538;
+  margin-bottom: 6px;
+}
+
+.ano-lancamento {
+  font-size: 15px;
+  color: #1e1e1e;
+}
+
+/* Botão e contador */
+.botao-acao {
+  margin: 6px auto 0;
+  padding: 8px 16px;
+  background: #8b1538;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.botao-acao:hover {
+  background: #f5f5f5;
+  color: #8b1538;
+}
+
+.contador-votos {
+  font-size: 14px;
+  color: #8b1538;
+  font-weight: 600;
+}
+
+/* Rodapé */
+.rodape-site {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo-rodape {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .grade-filmes {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .grade-filmes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grade-filmes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .conteudo-banner h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  .grade-filmes {
+    grid-template-columns: 1fr;
+  }
+  .navegacao-principal {
+    gap: 10px;
+  }
+  .conteudo-banner h1 {
+    font-size: 24px;
+  }
+}
